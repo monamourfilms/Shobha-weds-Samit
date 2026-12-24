@@ -1,0 +1,1419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Shubh Vivaah — Shobha &amp; Samit | 29 January 2027</title>
+
+  <!-- WhatsApp & Social Link Preview (Open Graph) Tags -->
+  <meta name="description" content="Join us on Friday, 29 January 2027 at Krishna Marriage Hall, Durgapur to celebrate the wedding &amp; Pritibhoj of Shobha Mahato &amp; Samit Prasad Singh." />
+  <meta name="theme-color" content="#6A0F1B" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Shubh Vivaah • Monamour Films &amp; Production" />
+  <meta property="og:title" content="Shubh Vivaah — Shobha &amp; Samit | 29 January 2027" />
+  <meta property="og:description" content="You are warmly invited to the wedding &amp; Pritibhoj of Shobha Mahato &amp; Samit Prasad Singh • Friday, 29 January 2027 • Krishna Marriage Hall, Durgapur." />
+  <meta property="og:url" content="https://gurcharan0.github.io/Shobha_weds_Samit_wedding_invitation/" />
+  <!-- Optional: If you upload a thumbnail image named preview.jpg to your GitHub folder, uncomment the line below -->
+  <!-- <meta property="og:image" content="https://gurcharan0.github.io/Shobha_weds_Samit_wedding_invitation/preview.jpg" /> -->
+
+  <!-- Twitter / Link Card Fallback -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shubh Vivaah — Shobha &amp; Samit | 29 January 2027" />
+  <meta name="twitter:description" content="You are warmly invited to the wedding &amp; Pritibhoj of Shobha &amp; Samit • 29 January 2027 • Krishna Marriage Hall, Durgapur." />
+
+  <!-- Google Fonts: Cinzel, Cormorant Garamond, Noto Serif Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: {
+              DEFAULT: '#6A0F1B',
+              dark: '#4A0710',
+              deep: '#33040A',
+              light: '#8B1A2B'
+            },
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#F5D77F',
+              pale: '#FBF0CC',
+              dark: '#9E7B19'
+            },
+            blush: {
+              DEFAULT: '#FDF2F0',
+              pink: '#F7DCE0',
+              warm: '#FFF9F5'
+            }
+          },
+          fontFamily: {
+            cinzel: ['Cinzel', 'serif'],
+            cormorant: ['Cormorant Garamond', 'serif'],
+            hindi: ['Noto Serif Devanagari', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base & Smooth Scrolling */
+    html {
+      scroll-behavior: smooth;
+      background-color: #2B0409;
+    }
+
+    body {
+      font-family: 'Cormorant Garamond', serif;
+      background: radial-gradient(circle at top, #520A14 0%, #2B0409 100%);
+      color: #4A0710;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Royal Frame Container (Mobile-First, centered on desktop) */
+    .royal-shell {
+      max-width: 460px;
+      margin: 0 auto;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #FDF2F0 0%, #FFF9F5 45%, #F9E6E8 100%);
+      position: relative;
+      box-shadow: 0 0 60px rgba(0, 0, 0, 0.65);
+      overflow-x: hidden;
+    }
+
+    /* Gold Shimmer Text */
+    .gold-text {
+      background: linear-gradient(135deg, #B8860B 0%, #F5D77F 45%, #D4AF37 70%, #9E7B19 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Ornate Gold Border Box */
+    .royal-card {
+      background: linear-gradient(180deg, rgba(255, 250, 246, 0.96) 0%, rgba(253, 242, 240, 0.96) 100%);
+      border: 1.5px solid rgba(212, 175, 55, 0.65);
+      box-shadow: 0 10px 30px rgba(74, 7, 16, 0.10), inset 0 0 0 4px rgba(253, 242, 240, 0.9), inset 0 0 0 5px rgba(212, 175, 55, 0.35);
+    }
+
+    /* =========================================
+       1. 3D BOOK COVER OVERLAY
+    ========================================= */
+    #book-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at center, #5E0C17 0%, #260308 100%);
+      transition: opacity 0.9s ease, visibility 0.9s ease;
+      padding: 1.25rem;
+    }
+
+    #book-overlay.opened {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .book-scene {
+      width: 100%;
+      max-width: 340px;
+      height: 500px;
+      perspective: 1600px;
+      cursor: pointer;
+    }
+
+    .book {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+    }
+
+    /* Inside Page visible as cover opens */
+    .book-inside {
+      position: absolute;
+      inset: 0;
+      border-radius: 6px 16px 16px 6px;
+      background: linear-gradient(135deg, #FFF9F5 0%, #F7DCE0 100%);
+      border: 2px solid #D4AF37;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    /* Front Cover that rotates in 3D */
+    .book-cover {
+      position: absolute;
+      inset: 0;
+      border-radius: 6px 16px 16px 6px;
+      background: linear-gradient(145deg, #7A1220 0%, #580914 55%, #3D050D 100%);
+      border: 2px solid #D4AF37;
+      box-shadow:
+        inset 12px 0 24px rgba(0, 0, 0, 0.45),
+        inset -2px 0 8px rgba(245, 215, 127, 0.3),
+        0 24px 55px rgba(0, 0, 0, 0.65);
+      transform-origin: left center;
+      transition: transform 1.25s cubic-bezier(0.22, 1, 0.36, 1);
+      backface-visibility: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.5rem 1.25rem;
+    }
+
+    /* Book Spine Accent */
+    .book-cover::before {
+      content: '';
+      position: absolute;
+      left: 10px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: linear-gradient(180deg, rgba(212, 175, 55, 0.15), rgba(245, 215, 127, 0.7), rgba(212, 175, 55, 0.15));
+    }
+
+    .book.is-open .book-cover {
+      transform: rotateY(-160deg);
+    }
+
+    /* Pulse prompt on book */
+    @keyframes gentlePulse {
+      0%, 100% { opacity: 0.75; transform: translateY(0); }
+      50% { opacity: 1; transform: translateY(-3px); }
+    }
+    .tap-pulse {
+      animation: gentlePulse 2.2s ease-in-out infinite;
+    }
+
+    /* =========================================
+       FALLING PETALS ANIMATION
+    ========================================= */
+    .petal-layer {
+      position: fixed;
+      inset: 0;
+      max-width: 460px;
+      margin: 0 auto;
+      pointer-events: none;
+      z-index: 30;
+      overflow: hidden;
+    }
+
+    .petal {
+      position: absolute;
+      top: -30px;
+      opacity: 0.75;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-10px) translateX(0) rotate(0deg);
+        opacity: 0;
+      }
+      10% { opacity: 0.8; }
+      90% { opacity: 0.7; }
+      100% {
+        transform: translateY(105vh) translateX(35px) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* =========================================
+       SCROLL REVEAL ANIMATION
+    ========================================= */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.85s ease-out, transform 0.85s ease-out;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================
+       ROYAL SCROLL (PULL TO REVEAL)
+    ========================================= */
+    .scroll-rod {
+      background: linear-gradient(180deg, #9E7B19 0%, #F5D77F 45%, #D4AF37 70%, #7A5C0E 100%);
+      box-shadow: 0 6px 14px rgba(74, 7, 16, 0.35);
+    }
+
+    .scroll-parchment {
+      background: linear-gradient(180deg, #FBF0CC 0%, #FFF9E8 20%, #FFF9E8 80%, #F6E2B3 100%);
+      border-left: 3px solid #D4AF37;
+      border-right: 3px solid #D4AF37;
+      box-shadow: inset 0 12px 20px rgba(158, 123, 25, 0.18), inset 0 -12px 20px rgba(158, 123, 25, 0.18);
+      overflow: hidden;
+      transition: height 0.15s ease-out;
+    }
+
+    .scroll-parchment.snapping {
+      transition: height 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .tassel-handle {
+      touch-action: none;
+      cursor: grab;
+      user-select: none;
+    }
+    .tassel-handle:active {
+      cursor: grabbing;
+    }
+
+    /* =========================================
+       SWIPEABLE CAROUSELS
+    ========================================= */
+    .carousel-track {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .carousel-track::-webkit-scrollbar {
+      display: none;
+    }
+    .carousel-slide {
+      flex: 0 0 100%;
+      scroll-snap-align: center;
+    }
+
+    /* Toast Notification */
+    #toast {
+      position: fixed;
+      bottom: 84px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #4A0710;
+      color: #F5D77F;
+      border: 1px solid #D4AF37;
+      padding: 10px 20px;
+      border-radius: 9999px;
+      font-size: 0.9rem;
+      font-family: 'Cinzel', serif;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.35s ease;
+      z-index: 80;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      white-space: nowrap;
+    }
+    #toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Music Button Wave */
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .music-playing .music-ring {
+      animation: spinSlow 6s linear infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-maroon selection:text-gold-light">
+
+  <!-- =========================================================
+       SCREEN 1: 3D OPENING "SHUBH VIVAAH" BOOK COVER
+  ========================================================== -->
+  <div id="book-overlay" role="dialog" aria-label="Wedding Invitation Cover">
+    <div class="book-scene" onclick="openWeddingBook()">
+      <div id="wedding-book" class="book">
+        <!-- Inside Page Preview (revealed as cover swings open) -->
+        <div class="book-inside">
+          <p class="font-hindi text-maroon text-lg font-semibold mb-2">॥ श्री गणेशाय नमः ॥</p>
+          <div class="w-16 h-[1.5px] bg-gold my-2"></div>
+          <p class="font-cinzel text-xs tracking-[0.25em] uppercase text-maroon-light mb-2">Welcome to the Wedding of</p>
+          <h2 class="font-cinzel text-2xl font-bold text-maroon">Shobha &amp; Samit</h2>
+          <p class="font-cormorant italic text-maroon-light text-lg mt-2">29 January 2027 &bull; Durgapur</p>
+        </div>
+
+        <!-- Front 3D Cover -->
+        <div class="book-cover">
+          <!-- Top Ornate Corner & Mantra -->
+          <div class="w-full text-center pt-1">
+            <div class="flex items-center justify-center gap-2 text-gold-light/90 text-xs font-hindi tracking-wider">
+              <span>卐</span>
+              <span>श्री गणेशाय नमः</span>
+              <span>卐</span>
+            </div>
+            <div class="w-32 h-[1px] bg-gradient-to-r from-transparent via-gold to-transparent mx-auto mt-2"></div>
+          </div>
+
+          <!-- Center Embossed Ganesh Emblem & Title -->
+          <div class="flex flex-col items-center text-center my-auto px-2">
+            <!-- Ornate Gold Ganesh Medallion SVG -->
+            <div class="w-24 h-24 rounded-full border-2 border-gold/80 bg-maroon-deep/70 flex items-center justify-center shadow-lg mb-4 relative">
+              <div class="absolute inset-1.5 rounded-full border border-dashed border-gold-light/50"></div>
+              <svg class="w-14 h-14 text-gold-light" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Crown / Mukut -->
+                <path d="M50 12 L42 26 H58 L50 12Z" fill="currentColor" opacity="0.95"/>
+                <path d="M36 29 H64 C62 24 56 22 50 22 C44 22 38 24 36 29Z" fill="currentColor"/>
+                <!-- Ears -->
+                <path d="M34 36 C20 32 16 48 24 58 C28 62 34 58 36 52" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M66 36 C80 32 84 48 76 58 C72 62 66 58 64 52" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+                <!-- Head & Tilak -->
+                <circle cx="50" cy="43" r="14" stroke="currentColor" stroke-width="3.5"/>
+                <path d="M50 33 V39" stroke="#F5D77F" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- Trunk -->
+                <path d="M50 47 C50 58 50 66 43 70 C38 73 34 69 36 64" stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none"/>
+                <!-- Blessings / Base Lotus -->
+                <path d="M30 82 Q50 74 70 82" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="50" cy="86" r="2.5" fill="currentColor"/>
+              </svg>
+            </div>
+
+            <p class="font-hindi text-gold-light text-base tracking-widest mb-1">॥ शुभ विवाह ॥</p>
+            <h1 class="font-cinzel text-3xl font-bold gold-text tracking-wider leading-tight">SHUBH VIVAAH</h1>
+            <div class="w-24 h-[1px] bg-gradient-to-r from-transparent via-gold to-transparent my-3"></div>
+            <p class="font-cormorant text-gold-pale text-xl italic tracking-wide">Shobha &amp; Samit</p>
+            <p class="font-cinzel text-[11px] text-gold-light/80 tracking-[0.22em] mt-1">29 JANUARY 2027</p>
+          </div>
+
+          <!-- Bottom Tap Prompt -->
+          <div class="w-full text-center pb-1">
+            <div class="tap-pulse inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-gold/60 bg-maroon-deep/70 text-gold-light text-xs font-cinzel tracking-widest uppercase">
+              <span>Tap the book to open</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gently Falling Rose & Marigold Petals -->
+  <div id="petal-layer" class="petal-layer" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       MAIN MOBILE-FIRST ROYAL INVITATION SHELL
+  ========================================================== -->
+  <main class="royal-shell pb-20">
+
+    <!-- Top Marigold Garland (Toran) SVG -->
+    <div class="w-full sticky top-0 z-20 pointer-events-none select-none">
+      <svg viewBox="0 0 460 56" class="w-full h-auto drop-shadow-md" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Deep Maroon Scallop Backing -->
+        <path d="M0 0 H460 V14 Q414 34 368 14 Q322 34 276 14 Q230 34 184 14 Q138 34 92 14 Q46 34 0 14 Z" fill="#6A0F1B" opacity="0.92"/>
+        <!-- Mango Leaves -->
+        <g fill="#2E6B3E">
+          <ellipse cx="23" cy="22" rx="5" ry="11" transform="rotate(-18 23 22)"/>
+          <ellipse cx="69" cy="22" rx="5" ry="11" transform="rotate(18 69 22)"/>
+          <ellipse cx="115" cy="22" rx="5" ry="11" transform="rotate(-18 115 22)"/>
+          <ellipse cx="161" cy="22" rx="5" ry="11" transform="rotate(18 161 22)"/>
+          <ellipse cx="207" cy="22" rx="5" ry="11" transform="rotate(-18 207 22)"/>
+          <ellipse cx="253" cy="22" rx="5" ry="11" transform="rotate(18 253 22)"/>
+          <ellipse cx="299" cy="22" rx="5" ry="11" transform="rotate(-18 299 22)"/>
+          <ellipse cx="345" cy="22" rx="5" ry="11" transform="rotate(18 345 22)"/>
+          <ellipse cx="391" cy="22" rx="5" ry="11" transform="rotate(-18 391 22)"/>
+          <ellipse cx="437" cy="22" rx="5" ry="11" transform="rotate(18 437 22)"/>
+        </g>
+        <!-- Marigold Flower Loops -->
+        <g>
+          <circle cx="46" cy="26" r="9" fill="#FF9F1C"/><circle cx="46" cy="26" r="5" fill="#F5D77F"/>
+          <circle cx="92" cy="18" r="8" fill="#E86A17"/><circle cx="92" cy="18" r="4" fill="#FFD166"/>
+          <circle cx="138" cy="26" r="9" fill="#FF9F1C"/><circle cx="138" cy="26" r="5" fill="#F5D77F"/>
+          <circle cx="184" cy="18" r="8" fill="#E86A17"/><circle cx="184" cy="18" r="4" fill="#FFD166"/>
+          <circle cx="230" cy="28" r="10" fill="#FF9F1C"/><circle cx="230" cy="28" r="5.5" fill="#F5D77F"/>
+          <circle cx="276" cy="18" r="8" fill="#E86A17"/><circle cx="276" cy="18" r="4" fill="#FFD166"/>
+          <circle cx="322" cy="26" r="9" fill="#FF9F1C"/><circle cx="322" cy="26" r="5" fill="#F5D77F"/>
+          <circle cx="368" cy="18" r="8" fill="#E86A17"/><circle cx="368" cy="18" r="4" fill="#FFD166"/>
+          <circle cx="414" cy="26" r="9" fill="#FF9F1C"/><circle cx="414" cy="26" r="5" fill="#F5D77F"/>
+        </g>
+        <!-- Hanging Golden Bells -->
+        <g fill="#D4AF37">
+          <circle cx="46" cy="39" r="3"/>
+          <circle cx="138" cy="39" r="3"/>
+          <circle cx="230" cy="43" r="3.5"/>
+          <circle cx="322" cy="39" r="3"/>
+          <circle cx="414" cy="39" r="3"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- =========================================================
+         SCREEN 2: ॥ शुभ विवाह ॥ & COUPLE INSIDE ROYAL ARCH
+    ========================================================== -->
+    <section class="relative px-5 pt-4 pb-10 text-center reveal visible">
+      <!-- Soft Corner Paper Flowers (SVG) -->
+      <svg class="w-20 h-20 absolute top-2 left-1 opacity-45 pointer-events-none" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="30" cy="30" r="22" fill="#F7DCE0"/>
+        <circle cx="52" cy="24" r="16" fill="#F3B6C2"/>
+        <circle cx="26" cy="52" r="15" fill="#F5D77F" opacity="0.6"/>
+        <circle cx="36" cy="36" r="7" fill="#D4AF37"/>
+      </svg>
+      <svg class="w-20 h-20 absolute top-2 right-1 opacity-45 pointer-events-none transform scale-x-[-1]" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="30" cy="30" r="22" fill="#F7DCE0"/>
+        <circle cx="52" cy="24" r="16" fill="#F3B6C2"/>
+        <circle cx="26" cy="52" r="15" fill="#F5D77F" opacity="0.6"/>
+        <circle cx="36" cy="36" r="7" fill="#D4AF37"/>
+      </svg>
+
+      <!-- Auspicious Header -->
+      <p class="font-hindi text-maroon text-sm font-semibold tracking-wider mb-1">卐 श्री गणेशाय नमः 卐</p>
+      <h2 class="font-hindi text-maroon text-2xl font-bold tracking-wide mb-2">॥ शुभ विवाह ॥</h2>
+      <p class="font-hindi text-xs text-maroon-light/90 leading-relaxed max-w-xs mx-auto mb-5">
+        मंगलम् भगवान विष्णुः मंगलम् गरुड़ध्वजः।<br/>
+        मंगलम् पुण्डरीकाक्षः मंगलाय तनो हरिः॥
+      </p>
+
+      <!-- Royal Mughal Arch Card -->
+      <div class="relative mx-auto max-w-sm rounded-t-[170px] rounded-b-3xl border-2 border-gold bg-gradient-to-b from-blush-warm via-blush to-blush-pink/60 px-6 pt-12 pb-8 shadow-xl">
+        <!-- Inner Gold Arch Border -->
+        <div class="pointer-events-none absolute inset-2.5 rounded-t-[160px] rounded-b-2xl border border-gold/50"></div>
+
+        <!-- Top Crest inside Arch -->
+        <div class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-maroon text-gold-light border border-gold mb-3 shadow">
+          <span class="font-hindi text-sm font-bold">शुभ</span>
+        </div>
+
+        <p class="font-cormorant italic text-maroon-light text-base mb-4">
+          With the boundless blessings of the Almighty
+        </p>
+
+        <!-- Bride Details -->
+        <div class="mb-4">
+          <p class="font-cinzel text-[10px] tracking-[0.25em] uppercase text-gold-dark font-semibold">Bride &bull; वधू पक्ष</p>
+          <h3 class="font-cinzel text-3xl font-bold text-maroon mt-1">Shobha Mahato</h3>
+          <p class="font-cormorant text-sm text-maroon-dark/90 mt-1 leading-snug">
+            Daughter of <strong>Mr. Umesh Mahato</strong> &amp; <strong>Mrs. Suchitra Devi</strong><br/>
+            <span class="text-xs text-maroon-light">A2 A3 Subhashpally, (MAMC) Golden Club, Durgapur</span>
+          </p>
+        </div>
+
+        <!-- Ornamental "Weds / संग" Divider -->
+        <div class="flex items-center justify-center gap-3 my-4">
+          <span class="h-[1px] w-14 bg-gradient-to-r from-transparent to-gold"></span>
+          <span class="w-10 h-10 rounded-full border border-gold bg-maroon text-gold-light flex items-center justify-center font-hindi text-sm font-semibold shadow-sm">संग</span>
+          <span class="h-[1px] w-14 bg-gradient-to-l from-transparent to-gold"></span>
+        </div>
+
+        <!-- Groom Details -->
+        <div class="mb-5">
+          <p class="font-cinzel text-[10px] tracking-[0.25em] uppercase text-gold-dark font-semibold">Groom &bull; वर पक्ष</p>
+          <h3 class="font-cinzel text-3xl font-bold text-maroon mt-1">Samit Prasad Singh</h3>
+          <p class="font-cormorant text-sm text-maroon-dark/90 mt-1 leading-snug">
+            Son of <strong>Late Mr. Bharat Prasad Singh</strong> &amp; <strong>Mrs. Shila Prasad Singh</strong><br/>
+            <span class="text-xs text-maroon-light">Muragachha Hospital Math, Sodepur, Kolkata</span>
+          </p>
+        </div>
+
+        <div class="w-24 h-[1px] bg-gradient-to-r from-transparent via-gold to-transparent mx-auto my-4"></div>
+
+        <!-- Formal Request -->
+        <p class="font-cormorant italic text-maroon-dark text-lg leading-snug px-2">
+          request the pleasure of your company &amp; blessings at their wedding celebration
+        </p>
+        <p class="font-hindi text-xs text-maroon-light mt-2">
+          पावन अग्नि के साक्षी में, दो जीवन एक होंगे,<br/>
+          सात फेरों के बंधन में, सातो वचन नेक होंगे।
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCREEN 3: "SAVE THE DATE — PULL TO REVEAL" ROYAL SCROLL
+    ========================================================== -->
+    <section class="px-5 py-8 text-center reveal">
+      <p class="font-cinzel text-xs tracking-[0.25em] uppercase text-gold-dark font-semibold">Save The Date</p>
+      <h2 class="font-cinzel text-2xl font-bold text-maroon mt-1 mb-2">Pull to Reveal</h2>
+      <p id="scroll-instruction" class="font-cormorant italic text-maroon-light text-base mb-5">
+        Pull the golden tassel down (or tap) to unroll
+      </p>
+
+      <div class="max-w-xs mx-auto select-none">
+        <!-- Top Golden Scroll Rod -->
+        <div class="scroll-rod h-6 rounded-full flex items-center justify-between px-2 relative z-10">
+          <span class="w-3 h-3 rounded-full bg-maroon border border-gold-light"></span>
+          <span class="font-cinzel text-[10px] tracking-[0.22em] text-maroon-deep font-bold uppercase">Royal Farman</span>
+          <span class="w-3 h-3 rounded-full bg-maroon border border-gold-light"></span>
+        </div>
+
+        <!-- Unrolling Parchment Body -->
+        <div id="scroll-parchment" class="scroll-parchment mx-3" style="height: 24px;">
+          <div class="px-5 py-6 text-center">
+            <p class="font-hindi text-maroon text-sm font-semibold mb-1">शुभ विवाह एवं प्रीतिभोज</p>
+            <div class="w-16 h-[1px] bg-gold mx-auto my-2"></div>
+            <p class="font-cinzel text-xs uppercase tracking-[0.2em] text-gold-dark">Friday</p>
+            <p class="font-cinzel text-2xl font-bold text-maroon my-1">29 January 2027</p>
+            <p class="font-cormorant text-lg font-semibold text-maroon-light">Pritibhoj: 7:00 PM Onwards</p>
+            <div class="w-12 h-[1px] bg-gold/70 mx-auto my-3"></div>
+            <p class="font-cinzel text-xs font-bold text-maroon uppercase tracking-wider">Krishna Marriage Hall</p>
+            <p class="font-cormorant text-sm text-maroon-dark mt-0.5 leading-snug">
+              MR - 1, Saptarshi Park (Shankarpur West),<br/>Durgapur - 713206
+            </p>
+          </div>
+        </div>
+
+        <!-- Bottom Golden Scroll Rod + Draggable Tassel -->
+        <div id="tassel-handle" class="tassel-handle relative z-10 flex flex-col items-center">
+          <div class="scroll-rod w-full h-6 rounded-full flex items-center justify-between px-2">
+            <span class="w-3 h-3 rounded-full bg-maroon border border-gold-light"></span>
+            <span class="font-cinzel text-[10px] tracking-widest text-maroon-deep font-bold">▼ DRAG OR TAP ▼</span>
+            <span class="w-3 h-3 rounded-full bg-maroon border border-gold-light"></span>
+          </div>
+          <!-- Silk Tassel SVG -->
+          <svg class="w-10 h-16 -mt-1 drop-shadow-md" viewBox="0 0 40 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <line x1="20" y1="0" x2="20" y2="18" stroke="#D4AF37" stroke-width="3"/>
+            <circle cx="20" cy="21" r="6" fill="#6A0F1B" stroke="#F5D77F" stroke-width="2"/>
+            <path d="M14 27 L9 58 Q20 63 31 58 L26 27 Z" fill="#8B1A2B" stroke="#D4AF37" stroke-width="1.5"/>
+            <line x1="17" y1="28" x2="14" y2="57" stroke="#F5D77F" stroke-width="1" opacity="0.65"/>
+            <line x1="20" y1="28" x2="20" y2="59" stroke="#F5D77F" stroke-width="1" opacity="0.65"/>
+            <line x1="23" y1="28" x2="26" y2="57" stroke="#F5D77F" stroke-width="1" opacity="0.65"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCREEN 4: LIVE COUNTDOWN + ADD TO CALENDAR
+    ========================================================== -->
+    <section class="px-5 py-8 text-center reveal">
+      <div class="royal-card rounded-3xl p-6">
+        <p class="font-cinzel text-xs tracking-[0.25em] uppercase text-gold-dark font-semibold">Counting Down To</p>
+        <h2 class="font-cinzel text-2xl font-bold text-maroon mt-1 mb-5">The Auspicious Day</h2>
+
+        <!-- Countdown Grid -->
+        <div class="grid grid-cols-4 gap-2.5 mb-6">
+          <div class="rounded-2xl bg-maroon text-gold-light py-3 px-1 border border-gold/70 shadow-inner">
+            <div id="cd-days" class="font-cinzel text-2xl font-bold leading-none">00</div>
+            <div class="font-cormorant text-xs uppercase tracking-wider text-gold-pale/90 mt-1">Days</div>
+          </div>
+          <div class="rounded-2xl bg-maroon text-gold-light py-3 px-1 border border-gold/70 shadow-inner">
+            <div id="cd-hours" class="font-cinzel text-2xl font-bold leading-none">00</div>
+            <div class="font-cormorant text-xs uppercase tracking-wider text-gold-pale/90 mt-1">Hours</div>
+          </div>
+          <div class="rounded-2xl bg-maroon text-gold-light py-3 px-1 border border-gold/70 shadow-inner">
+            <div id="cd-mins" class="font-cinzel text-2xl font-bold leading-none">00</div>
+            <div class="font-cormorant text-xs uppercase tracking-wider text-gold-pale/90 mt-1">Mins</div>
+          </div>
+          <div class="rounded-2xl bg-maroon text-gold-light py-3 px-1 border border-gold/70 shadow-inner">
+            <div id="cd-secs" class="font-cinzel text-2xl font-bold leading-none">00</div>
+            <div class="font-cormorant text-xs uppercase tracking-wider text-gold-pale/90 mt-1">Secs</div>
+          </div>
+        </div>
+
+        <!-- Calendar Action Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <button onclick="downloadICS()" class="w-full sm:w-auto px-5 py-2.5 rounded-full bg-maroon text-gold-light border border-gold font-cinzel text-xs tracking-wider uppercase shadow-md hover:bg-maroon-dark active:scale-95 transition">
+            Add to Calendar (.ics)
+          </button>
+          <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Shubh+Vivaah+%E2%80%94+Shobha+%26+Samit&dates=20270129T133000Z/20270129T183000Z&details=We+cordially+invite+you+to+the+wedding+and+Pritibhoj+of+Shobha+Mahato+%26+Samit+Prasad+Singh.&location=Krishna+Marriage+Hall,+MR+-+1,+Saptarshi+Park,+Shankarpur+West,+Durgapur+713206" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-2.5 rounded-full bg-blush-warm text-maroon border border-gold font-cinzel text-xs tracking-wider uppercase shadow-sm hover:bg-gold-pale active:scale-95 transition">
+            Google Calendar
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCREEN 5: "WEDDING FESTIVITIES" SWIPEABLE CAROUSEL
+    ========================================================== -->
+    <section class="py-8 reveal">
+      <div class="px-5 text-center mb-5">
+        <p class="font-cinzel text-xs tracking-[0.25em] uppercase text-gold-dark font-semibold">वैवाहिक कार्यक्रम</p>
+        <h2 class="font-cinzel text-2xl font-bold text-maroon mt-1">Wedding Festivities</h2>
+        <p class="font-cormorant italic text-maroon-light text-base">Swipe to explore each ceremony</p>
+      </div>
+
+      <!-- Carousel Track -->
+      <div class="relative px-4">
+        <div id="festivities-track" class="carousel-track gap-4">
+
+          <!-- Card 1: Matkor / Mehendi / Sangeet -->
+          <article class="carousel-slide px-1">
+            <div class="royal-card rounded-3xl p-6 text-center h-full flex flex-col justify-between">
+              <div>
+                <div class="w-16 h-16 mx-auto rounded-full bg-emerald-900/10 border border-gold flex items-center justify-center mb-3">
+                  <!-- Dholak & Mehendi Motif SVG -->
+                  <svg class="w-9 h-9 text-maroon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z"/>
+                  </svg>
+                </div>
+                <p class="font-hindi text-maroon-light text-sm font-semibold">मटकोर / मेहंदी / संगीत</p>
+                <h3 class="font-cinzel text-xl font-bold text-maroon mt-1">Matkor, Mehendi &amp; Sangeet</h3>
+                <div class="w-16 h-[1px] bg-gold mx-auto my-3"></div>
+                <p class="font-cinzel text-sm font-semibold text-maroon-dark">Wednesday, 27 January 2027</p>
+                <p class="font-cormorant text-base text-maroon-light mt-1">Evening Festivities &bull; Music, Henna &amp; Joy</p>
+                <p class="font-cormorant text-sm text-maroon-dark/90 mt-2">
+                  <strong>Venue:</strong> A2 A3 Subhashpally, (MAMC) Golden Club, Durgapur
+                </p>
+              </div>
+              <!-- Dress Code Swatch -->
+              <div class="mt-5 pt-3 border-t border-gold/40 flex items-center justify-center gap-2">
+                <span class="w-4 h-4 rounded-full border border-gold" style="background:#2E6B3E;"></span>
+                <span class="w-4 h-4 rounded-full border border-gold" style="background:#EAB308;"></span>
+                <span class="font-cormorant text-sm font-semibold text-maroon">Dress Code: Mehndi Green &amp; Festive Yellow</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Satyanarayan Pujan, Haldi & Ghidhari -->
+          <article class="carousel-slide px-1">
+            <div class="royal-card rounded-3xl p-6 text-center h-full flex flex-col justify-between">
+              <div>
+                <div class="w-16 h-16 mx-auto rounded-full bg-amber-500/15 border border-gold flex items-center justify-center mb-3">
+                  <!-- Kalash / Diya Motif SVG -->
+                  <svg class="w-9 h-9 text-maroon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c2 2.5 2 4.5 0 6-2-1.5-2-3.5 0-6zM5 14c0 3.5 3.1 6 7 6s7-2.5 7-6H5z"/>
+                  </svg>
+                </div>
+                <p class="font-hindi text-maroon-light text-sm font-semibold">श्री सत्यनारायण पूजन, हल्दी, घीढारी</p>
+                <h3 class="font-cinzel text-xl font-bold text-maroon mt-1">Satyanarayan Pujan &amp; Haldi</h3>
+                <div class="w-16 h-[1px] bg-gold mx-auto my-3"></div>
+                <p class="font-cinzel text-sm font-semibold text-maroon-dark">Thursday, 28 January 2027</p>
+                <p class="font-cormorant text-base text-maroon-light mt-1">Sacred Prayers, Haldi &amp; Ghidhari Rituals</p>
+                <p class="font-cormorant text-sm text-maroon-dark/90 mt-2">
+                  <strong>Venue:</strong> A2 A3 Subhashpally, (MAMC) Golden Club, Durgapur
+                </p>
+              </div>
+              <!-- Dress Code Swatch -->
+              <div class="mt-5 pt-3 border-t border-gold/40 flex items-center justify-center gap-2">
+                <span class="w-4 h-4 rounded-full border border-gold" style="background:#F59E0B;"></span>
+                <span class="w-4 h-4 rounded-full border border-gold" style="background:#FDE047;"></span>
+                <span class="font-cormorant text-sm font-semibold text-maroon">Dress Code: Haldi Yellow &amp; Marigold</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Shubh Vivaah & Pritibhoj -->
+          <article class="carousel-slide px-1">
+            <div class="royal-card rounded-3xl p-6 text-center h-full flex flex-col justify-between">
+              <div>
+                <div class="w-16 h-16 mx-auto rounded-full bg-maroon/10 border border-gold flex items-center justify-center mb-3">
+                  <!-- Sacred Fire / Crown Motif SVG -->
+                  <svg class="w-9 h-9 text-maroon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 2l2.4 7.4h7.6l-6 4.6 2.3 7-6.3-4.6L5.7 21l2.3-7-6-4.6h7.6L12 2z"/>
+                  </svg>
+                </div>
+                <p class="font-hindi text-maroon-light text-sm font-semibold">शुभ विवाह एवं प्रीतिभोज</p>
+                <h3 class="font-cinzel text-xl font-bold text-maroon mt-1">Shubh Vivaah &amp; Pritibhoj</h3>
+                <div class="w-16 h-[1px] bg-gold mx-auto my-3"></div>
+                <p class="font-cinzel text-sm font-semibold text-maroon-dark">Friday, 29 January 2027</p>
+                <p class="font-cormorant text-base text-maroon-light mt-1">Pritibhoj Dinner: 7:00 PM Onwards</p>
+                <p class="font-cormorant text-sm text-maroon-dark/90 mt-2">
+                  <strong>Venue:</strong> Krishna Marriage Hall, Saptarshi Park, Durgapur
+                </p>
+              </div>
+              <!-- Dress Code Swatch -->
+              <div class="mt-5 pt-3 border-t border-gold/40 flex items-center justify-center gap-2">
+                <span class="w-4 h-4 rounded-full border border-gold" style="background:#6A0F1B;"></span>
+                <span class="w-4 h-4 rounded-full border border-gold" style="background:#D4AF37;"></span>
+                <span class="font-cormorant text-sm font-semibold text-maroon">Dress Code: Royal Maroon, Red &amp; Gold</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Carousel Controls & Dots -->
+        <div class="flex items-center justify-center gap-4 mt-4">
+          <button onclick="scrollCarousel('festivities-track', -1)" aria-label="Previous ceremony" class="w-9 h-9 rounded-full border border-gold bg-blush-warm text-maroon flex items-center justify-center shadow-sm active:scale-95">
+            &#8249;
+          </button>
+          <div id="festivities-dots" class="flex items-center gap-2">
+            <span class="w-5 h-2.5 rounded-full bg-maroon transition-all"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-gold/50 transition-all"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-gold/50 transition-all"></span>
+          </div>
+          <button onclick="scrollCarousel('festivities-track', 1)" aria-label="Next ceremony" class="w-9 h-9 rounded-full border border-gold bg-blush-warm text-maroon flex items-center justify-center shadow-sm active:scale-95">
+            &#8250;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCREEN 6: "OUR STORY & KEEPSAKES" SWIPEABLE CAROUSEL
+    ========================================================== -->
+    <section class="py-8 reveal">
+      <div class="px-5 text-center mb-5">
+        <p class="font-cinzel text-xs tracking-[0.25em] uppercase text-gold-dark font-semibold">Sacred Union</p>
+        <h2 class="font-cinzel text-2xl font-bold text-maroon mt-1">Our Story &amp; Blessings</h2>
+        <p class="font-cormorant italic text-maroon-light text-base">Swipe through our cherished milestones</p>
+      </div>
+
+      <div class="relative px-4">
+        <div id="story-track" class="carousel-track gap-4">
+
+          <!-- Story Card 1 -->
+          <article class="carousel-slide px-1">
+            <div class="royal-card rounded-3xl overflow-hidden text-center">
+              <div class="h-44 bg-gradient-to-br from-maroon via-maroon-light to-maroon-dark flex flex-col items-center justify-center p-6 text-gold-light relative">
+                <div class="w-16 h-16 rounded-full border border-gold/80 flex items-center justify-center mb-2 bg-maroon-deep/40">
+                  <span class="font-hindi text-2xl">ॐ</span>
+                </div>
+                <p class="font-cinzel text-sm tracking-[0.2em] uppercase">Two Families Unite</p>
+              </div>
+              <div class="p-5">
+                <h3 class="font-cinzel text-lg font-bold text-maroon">Durgapur Meets Kolkata</h3>
+                <p class="font-cormorant text-base text-maroon-dark/90 mt-1.5 leading-relaxed">
+                  Guided by tradition and blessed by elders, two loving families come together to celebrate the bond of Shobha &amp; Samit.
+                </p>
+                <p class="font-cinzel text-[11px] uppercase tracking-widest text-gold-dark mt-3">West Bengal &bull; 2026–2027</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Story Card 2: Bal Manuhar -->
+          <article class="carousel-slide px-1">
+            <div class="royal-card rounded-3xl overflow-hidden text-center">
+              <div class="h-44 bg-gradient-to-br from-amber-700 via-maroon to-maroon-deep flex flex-col items-center justify-center p-6 text-gold-light">
+                <p class="font-cinzel text-xs tracking-[0.25em] uppercase text-gold-pale mb-2">Bal Manuhar &bull; बाल मनुहार</p>
+                <p class="font-hindi text-xl font-semibold leading-relaxed text-gold-light">
+                  “मेरी दीदी के शादी में<br/>जलूल से जलूल आना”
+                </p>
+                <p class="font-hindi text-sm text-gold-pale mt-2">— प्रतीक महतो</p>
+              </div>
+              <div class="p-5">
+                <h3 class="font-cinzel text-lg font-bold text-maroon">A Little Brother's Invite</h3>
+                <p class="font-cormorant text-base text-maroon-dark/90 mt-1.5 leading-relaxed">
+                  “Please do come to my Didi's wedding!” — With endless excitement and love from Prateek Mahato.
+                </p>
+                <p class="font-cinzel text-[11px] uppercase tracking-widest text-gold-dark mt-3">Subhashpally, Durgapur &bull; 2027</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Story Card 3: Seven Vows -->
+          <article class="carousel-slide px-1">
+            <div class="royal-card rounded-3xl overflow-hidden text-center">
+              <div class="h-44 bg-gradient-to-br from-maroon-dark via-maroon-light to-amber-800 flex flex-col items-center justify-center p-6 text-gold-light">
+                <p class="font-hindi text-2xl font-bold mb-2">सप्तपदी</p>
+                <p class="font-cormorant italic text-lg text-gold-pale">Seven Steps, Seven Sacred Vows</p>
+              </div>
+              <div class="p-5">
+                <h3 class="font-cinzel text-lg font-bold text-maroon">Forever Begins</h3>
+                <p class="font-cormorant text-base text-maroon-dark/90 mt-1.5 leading-relaxed">
+                  With the sacred fire as witness, two souls promise a lifetime of companionship, respect, and joy.
+                </p>
+                <p class="font-cinzel text-[11px] uppercase tracking-widest text-gold-dark mt-3">29 January 2027 &bull; Durgapur</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Carousel Controls & Dots -->
+        <div class="flex items-center justify-center gap-4 mt-4">
+          <button onclick="scrollCarousel('story-track', -1)" aria-label="Previous story" class="w-9 h-9 rounded-full border border-gold bg-blush-warm text-maroon flex items-center justify-center shadow-sm active:scale-95">
+            &#8249;
+          </button>
+          <div id="story-dots" class="flex items-center gap-2">
+            <span class="w-5 h-2.5 rounded-full bg-maroon transition-all"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-gold/50 transition-all"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-gold/50 transition-all"></span>
+          </div>
+          <button onclick="scrollCarousel('story-track', 1)" aria-label="Next story" class="w-9 h-9 rounded-full border border-gold bg-blush-warm text-maroon flex items-center justify-center shadow-sm active:scale-95">
+            &#8250;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCREEN 7: PRITIBHOJ & FAMILY WELCOME (DARSHANABHILASHI & RSVP)
+    ========================================================== -->
+    <section class="px-5 py-8 reveal">
+      <div class="rounded-3xl bg-gradient-to-b from-maroon via-maroon-dark to-maroon-deep text-gold-pale border-2 border-gold p-6 text-center shadow-2xl relative overflow-hidden">
+        <div class="pointer-events-none absolute inset-2 rounded-2xl border border-gold/40"></div>
+
+        <p class="font-hindi text-gold-light text-sm tracking-wider">के पावन परिणय</p>
+        <h2 class="font-cinzel text-2xl font-bold gold-text mt-1">Pritibhoj</h2>
+        <div class="w-20 h-[1px] bg-gradient-to-r from-transparent via-gold to-transparent mx-auto my-3"></div>
+
+        <p class="font-cormorant text-lg leading-snug text-gold-pale">
+          Friday, 29 January 2027 &bull; <strong>7:00 PM Onwards</strong>
+        </p>
+        <p class="font-cormorant italic text-sm text-gold-light/90 mt-1">
+          Krishna Marriage Hall, Saptarshi Park, Durgapur
+        </p>
+
+        <!-- Darshanabhilashi -->
+        <div class="mt-6 pt-4 border-t border-gold/30">
+          <p class="font-cinzel text-[11px] tracking-[0.22em] uppercase text-gold-light mb-1">Darshanabhilashi &bull; दर्शनाभिलाषी</p>
+          <p class="font-cormorant text-sm leading-relaxed text-gold-pale/95">
+            Umesh Mahato, Dinesh Mahato, Unmukh Mahato, Prateek Mahato, Shivshankar Mahato, Aklesh Mahato, Rambabu Mahato, Sunil Mahato &amp; Entire Family
+          </p>
+        </div>
+
+        <!-- RSVP / Aakankshi Contact Buttons -->
+        <div class="mt-5 pt-4 border-t border-gold/30">
+          <p class="font-cinzel text-[11px] tracking-[0.22em] uppercase text-gold-light mb-3">Aakankshi / RSVP &bull; आकांक्षी</p>
+          <div class="flex flex-col sm:flex-row gap-2.5 justify-center">
+            <a href="tel:+918967681770" class="px-4 py-2.5 rounded-full bg-gold/15 border border-gold text-gold-light font-cormorant text-base font-semibold hover:bg-gold hover:text-maroon-deep transition">
+              Shri Umesh Mahato: 89676 81770
+            </a>
+            <a href="tel:+919064248938" class="px-4 py-2.5 rounded-full bg-gold/15 border border-gold text-gold-light font-cormorant text-base font-semibold hover:bg-gold hover:text-maroon-deep transition">
+              Shri Ravi Prasad: 90642 48938
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCREEN 8: "HOW TO REACH" VENUE MAP CARD & DIRECTIONS
+    ========================================================== -->
+    <section class="px-5 py-8 text-center reveal">
+      <p class="font-cinzel text-xs tracking-[0.25em] uppercase text-gold-dark font-semibold">शुभ विवाह स्थान</p>
+      <h2 class="font-cinzel text-2xl font-bold text-maroon mt-1 mb-5">How to Reach</h2>
+
+      <div class="royal-card rounded-3xl overflow-hidden">
+        <!-- Stylised Royal Map Graphic -->
+        <div class="relative h-44 bg-gradient-to-br from-blush-pink via-gold-pale to-blush flex items-center justify-center overflow-hidden border-b border-gold/50">
+          <svg class="absolute inset-0 w-full h-full opacity-35" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M0 40 Q100 60 200 30 T400 50" stroke="#9E7B19" stroke-width="2" stroke-dasharray="6 4"/>
+            <path d="M0 140 Q140 110 260 150 T400 120" stroke="#6A0F1B" stroke-width="2.5"/>
+            <path d="M120 0 Q150 100 110 200" stroke="#9E7B19" stroke-width="2"/>
+            <path d="M290 0 Q260 100 310 200" stroke="#9E7B19" stroke-width="1.5" stroke-dasharray="4 4"/>
+          </svg>
+          <!-- Venue Pin -->
+          <div class="relative z-10 flex flex-col items-center">
+            <div class="w-12 h-12 rounded-full bg-maroon text-gold-light border-2 border-gold shadow-lg flex items-center justify-center">
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+              </svg>
+            </div>
+            <span class="mt-2 px-3 py-1 rounded-full bg-maroon text-gold-light font-cinzel text-[11px] tracking-wider shadow">
+              Krishna Marriage Hall
+            </span>
+          </div>
+        </div>
+
+        <!-- Address & Action Buttons -->
+        <div class="p-6">
+          <h3 class="font-cinzel text-lg font-bold text-maroon">Krishna Marriage Hall</h3>
+          <p id="venue-address" class="font-cormorant text-base text-maroon-dark mt-1 leading-relaxed">
+            Krishna Marriage Hall, MR - 1, Saptarshi Park (Shankarpur West), Durgapur - 713206, West Bengal
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mt-5">
+            <a href="https://www.google.com/maps/search/?api=1&query=Krishna+Marriage+Hall+Saptarshi+Park+Shankarpur+West+Durgapur+713206" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-2.5 rounded-full bg-maroon text-gold-light border border-gold font-cinzel text-xs tracking-wider uppercase shadow-md hover:bg-maroon-dark active:scale-95 transition">
+              Get Directions
+            </a>
+            <button onclick="copyAddress()" class="w-full sm:w-auto px-5 py-2.5 rounded-full bg-blush-warm text-maroon border border-gold font-cinzel text-xs tracking-wider uppercase shadow-sm hover:bg-gold-pale active:scale-95 transition">
+              Copy Address
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Blessing -->
+      <footer class="mt-10 pb-4 text-center">
+        <div class="w-20 h-[1px] bg-gradient-to-r from-transparent via-gold to-transparent mx-auto mb-3"></div>
+        <p class="font-cinzel text-sm font-bold text-maroon tracking-wider">Shobha &amp; Samit</p>
+        <p class="font-cormorant italic text-maroon-light text-base mt-1">We eagerly await your gracious presence</p>
+
+        <!-- Creator Credit: Monamour Films & Production -->
+        <div class="mt-8 pt-5 border-t border-gold/40 max-w-xs mx-auto">
+          <p class="font-cormorant text-xs uppercase tracking-[0.2em] text-maroon-light/80">
+            This Invitation is created by
+          </p>
+          <p class="font-cinzel text-sm font-bold text-maroon tracking-wider mt-1">
+            Monamour Films &amp; Production
+          </p>
+          <p class="font-cormorant italic text-sm text-maroon-light mt-1.5">
+            For more information
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-2.5 mt-2.5">
+            <a href="tel:+918906976910" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-blush-warm border border-gold/70 text-maroon font-cinzel text-xs tracking-wider shadow-sm hover:bg-gold-pale active:scale-95 transition">
+              <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.56.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.24.2 2.45.57 3.56a1 1 0 01-.25 1.01l-2.2 2.22z"/>
+              </svg>
+              <span>8906976910</span>
+            </a>
+            <a href="https://wa.me/918906976910?text=Hello%20Monamour%20Films%20%26%20Production%2C%20I%20saw%20your%20wedding%20invitation%20and%20would%20like%20more%20information." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#1F6E43] border border-gold text-gold-pale font-cinzel text-xs tracking-wider shadow-sm hover:bg-[#175734] active:scale-95 transition">
+              <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.46 0 .1 5.36.1 11.96c0 2.11.55 4.17 1.6 5.99L0 24l6.23-1.63a11.9 11.9 0 005.83 1.49h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.19-1.24-6.19-3.51-8.42zM12.07 21.84h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.86 9.86 0 01-1.52-5.28c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 012.9 7c0 5.46-4.44 9.88-9.93 9.88zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       SCREEN 9: FLOATING SHEHNAI / MP3 MUSIC BUTTON & AUDIO
+  ========================================================== -->
+  <audio id="weddingMusic" loop preload="auto">
+    <source src="wedding-music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <button id="music-btn" onclick="toggleMusic()" aria-label="Play or pause wedding music" class="fixed bottom-5 right-5 z-50 w-13 h-13 p-3 rounded-full bg-maroon text-gold-light border-2 border-gold shadow-2xl flex items-center justify-center active:scale-95 transition">
+    <span class="music-ring absolute inset-0 rounded-full border border-dashed border-gold-light/60 pointer-events-none"></span>
+    <!-- Play Icon -->
+    <svg id="icon-play" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
+    </svg>
+    <!-- Pause Icon (hidden initially) -->
+    <svg id="icon-pause" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+    </svg>
+  </button>
+
+  <!-- Toast Message Box -->
+  <div id="toast" role="status" aria-live="polite">Address copied to clipboard!</div>
+
+  <!-- =========================================================
+       JAVASCRIPT: INTERACTIONS, COUNTDOWN, SCROLL & MUSIC PLAYER
+  ========================================================== -->
+  <script>
+    // === CHANGE YOUR MP3 FILE NAME OR DIRECT URL HERE ===
+    const CUSTOM_MP3_SRC = "wedding-music.mp3";
+
+    /* ---------------------------------------------------------
+       1. 3D BOOK COVER OPENING
+    --------------------------------------------------------- */
+    let bookOpened = false;
+    function openWeddingBook() {
+      if (bookOpened) return;
+      bookOpened = true;
+      const book = document.getElementById('wedding-book');
+      const overlay = document.getElementById('book-overlay');
+      book.classList.add('is-open');
+
+      // Automatically start music on book open (user gesture) unless manually muted
+      if (!userManuallyMuted && !isPlaying) {
+        startMusic(true);
+      }
+
+      setTimeout(() => {
+        overlay.classList.add('opened');
+      }, 950);
+    }
+
+    /* ---------------------------------------------------------
+       2. FALLING PETALS GENERATOR
+    --------------------------------------------------------- */
+    function initPetals() {
+      const container = document.getElementById('petal-layer');
+      if (!container) return;
+      const colors = ['#F7DCE0', '#F3B6C2', '#FF9F1C', '#F5D77F'];
+      const count = 14;
+
+      for (let i = 0; i < count; i++) {
+        const petal = document.createElement('div');
+        petal.className = 'petal';
+        const size = 10 + Math.random() * 10;
+        const left = Math.random() * 100;
+        const duration = 9 + Math.random() * 8;
+        const delay = Math.random() * 10;
+        const color = colors[i % colors.length];
+
+        petal.style.left = left + '%';
+        petal.style.animationDuration = duration + 's';
+        petal.style.animationDelay = '-' + delay + 's';
+        petal.innerHTML = `<svg width="${size}" height="${size}" viewBox="0 0 20 20"><path d="M10 0 C15 5, 18 12, 10 20 C2 12, 5 5, 10 0 Z" fill="${color}" /></svg>`;
+        container.appendChild(petal);
+      }
+    }
+
+    /* ---------------------------------------------------------
+       3. SCROLL REVEAL OBSERVER
+    --------------------------------------------------------- */
+    function initReveal() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    }
+
+    /* ---------------------------------------------------------
+       4. INTERACTIVE PULL-TO-REVEAL ROYAL SCROLL
+    --------------------------------------------------------- */
+    function initRoyalScroll() {
+      const parchment = document.getElementById('scroll-parchment');
+      const handle = document.getElementById('tassel-handle');
+      const instruction = document.getElementById('scroll-instruction');
+      if (!parchment || !handle || !instruction) return;
+      const minH = 24;
+      const maxH = 265;
+      let currentH = minH;
+      let isDragging = false;
+      let startY = 0;
+      let startH = minH;
+      let moved = false;
+
+      function setHeight(h, snap = false) {
+        currentH = Math.max(minH, Math.min(maxH, h));
+        if (snap) parchment.classList.add('snapping');
+        else parchment.classList.remove('snapping');
+        parchment.style.height = currentH + 'px';
+
+        if (currentH > maxH * 0.75) {
+          instruction.textContent = 'Scroll unrolled — Save the Date!';
+        } else {
+          instruction.textContent = 'Pull the golden tassel down (or tap) to unroll';
+        }
+      }
+
+      function onStart(clientY) {
+        isDragging = true;
+        moved = false;
+        startY = clientY;
+        startH = currentH;
+        parchment.classList.remove('snapping');
+      }
+
+      function onMove(clientY) {
+        if (!isDragging) return;
+        const delta = clientY - startY;
+        if (Math.abs(delta) > 5) moved = true;
+        setHeight(startH + delta, false);
+      }
+
+      function onEnd() {
+        if (!isDragging) return;
+        isDragging = false;
+        if (!moved) {
+          // Tap fallback toggles open/close
+          setHeight(currentH < maxH / 2 ? maxH : minH, true);
+        } else {
+          // Snap open if pulled past 35%
+          setHeight(currentH > minH + (maxH - minH) * 0.35 ? maxH : minH, true);
+        }
+      }
+
+      // Mouse events
+      handle.addEventListener('mousedown', (e) => onStart(e.clientY));
+      window.addEventListener('mousemove', (e) => onMove(e.clientY));
+      window.addEventListener('mouseup', onEnd);
+
+      // Touch events
+      handle.addEventListener('touchstart', (e) => {
+        if (e.touches.length) onStart(e.touches[0].clientY);
+      }, { passive: true });
+      window.addEventListener('touchmove', (e) => {
+        if (isDragging && e.touches.length) onMove(e.touches[0].clientY);
+      }, { passive: true });
+      window.addEventListener('touchend', onEnd);
+    }
+
+    /* ---------------------------------------------------------
+       5. LIVE COUNTDOWN TO 29 JAN 2027, 7:00 PM IST
+    --------------------------------------------------------- */
+    function initCountdown() {
+      const target = new Date('2027-01-29T19:00:00+05:30').getTime();
+
+      function update() {
+        const now = Date.now();
+        const diff = Math.max(0, target - now);
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+        document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+        document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+        document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+      }
+
+      update();
+      setInterval(update, 1000);
+    }
+
+    /* ---------------------------------------------------------
+       6. DOWNLOAD .ICS CALENDAR FILE
+    --------------------------------------------------------- */
+    function downloadICS() {
+      const icsContent = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//ShobhaSamitWedding//EN',
+        'BEGIN:VEVENT',
+        'DTSTART:20270129T133000Z',
+        'DTEND:20270129T183000Z',
+        'SUMMARY:Shubh Vivaah & Pritibhoj — Shobha & Samit',
+        'DESCRIPTION:We cordially invite you to the wedding and Pritibhoj of Shobha Mahato & Samit Prasad Singh.',
+        'LOCATION:Krishna Marriage Hall, MR - 1, Saptarshi Park (Shankarpur West), Durgapur - 713206, West Bengal',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Shobha-Samit-Wedding.ics';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Calendar invite downloaded!');
+    }
+
+    /* ---------------------------------------------------------
+       7. CAROUSEL NAVIGATION & DOT INDICATORS
+    --------------------------------------------------------- */
+    function scrollCarousel(trackId, direction) {
+      const track = document.getElementById(trackId);
+      const slideWidth = track.clientWidth;
+      track.scrollBy({ left: direction * slideWidth, behavior: 'smooth' });
+    }
+
+    function bindCarouselDots(trackId, dotsId) {
+      const track = document.getElementById(trackId);
+      const dotsEl = document.getElementById(dotsId);
+      if (!track || !dotsEl) return;
+      const dots = dotsEl.children;
+      track.addEventListener('scroll', () => {
+        const index = Math.round(track.scrollLeft / track.clientWidth);
+        Array.from(dots).forEach((dot, i) => {
+          dot.className = i === index
+            ? 'w-5 h-2.5 rounded-full bg-maroon transition-all'
+            : 'w-2.5 h-2.5 rounded-full bg-gold/50 transition-all';
+        });
+      });
+    }
+
+    /* ---------------------------------------------------------
+       8. COPY ADDRESS & TOAST NOTIFICATION
+    --------------------------------------------------------- */
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2600);
+    }
+
+    function copyAddress() {
+      const address = document.getElementById('venue-address').textContent.trim();
+      const textarea = document.createElement('textarea');
+      textarea.value = address;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast('Venue address copied!');
+      } catch (err) {
+        showToast('Could not copy address');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    /* ---------------------------------------------------------
+       9. CUSTOM MP3 PLAYER WITH SYNTHESIZED SHEHNAI FALLBACK
+       Plays CUSTOM_MP3_SRC if available; silently falls back to
+       gentle Web Audio API shehnai if the MP3 is missing.
+    --------------------------------------------------------- */
+    let audioCtx = null;
+    let isPlaying = false;
+    let userManuallyMuted = false;
+    let useSynthFallback = false;
+    let melodyTimer = null;
+    let droneNodes = [];
+
+    const audioEl = document.getElementById('weddingMusic');
+    if (audioEl && CUSTOM_MP3_SRC) {
+      audioEl.src = CUSTOM_MP3_SRC;
+      audioEl.volume = 0.75;
+      audioEl.addEventListener('error', () => {
+        useSynthFallback = true;
+        if (isPlaying) {
+          startSynthPlayback();
+        }
+      });
+    }
+
+    // Frequencies (Hz) in D major pentatonic (Raga Bhupali: Sa Re Ga Pa Dha Sa')
+    const notes = {
+      Sa: 293.66,  // D4
+      Re: 329.63,  // E4
+      Ga: 369.99,  // F#4
+      Pa: 440.00,  // A4
+      Dha: 493.88, // B4
+      SaH: 587.33, // D5
+      ReH: 659.25  // E5
+    };
+
+    const shehnaiPhrase = [
+      { f: notes.Sa, d: 0.9 }, { f: notes.Re, d: 0.6 }, { f: notes.Ga, d: 1.0 },
+      { f: notes.Pa, d: 0.8 }, { f: notes.Dha, d: 0.7 }, { f: notes.SaH, d: 1.3 },
+      { f: notes.Dha, d: 0.7 }, { f: notes.Pa, d: 0.9 }, { f: notes.Ga, d: 0.7 },
+      { f: notes.Re, d: 0.7 }, { f: notes.Sa, d: 1.4 }
+    ];
+    let noteIndex = 0;
+
+    function startDrone() {
+      if (droneNodes.length > 0) return;
+      const masterGain = audioCtx.createGain();
+      masterGain.gain.value = 0.035;
+      masterGain.connect(audioCtx.destination);
+
+      [146.83, 220.00].forEach((freq) => { // Low Sa & Pa drone
+        const osc = audioCtx.createOscillator();
+        osc.type = 'sine';
+        osc.frequency.value = freq;
+        osc.connect(masterGain);
+        osc.start();
+        droneNodes.push(osc);
+      });
+    }
+
+    function stopDrone() {
+      droneNodes.forEach((osc) => {
+        try { osc.stop(); } catch (e) {}
+      });
+      droneNodes = [];
+    }
+
+    function playShehnaiNote(freq, duration) {
+      if (!audioCtx || !isPlaying || !useSynthFallback) return;
+      const now = audioCtx.currentTime;
+
+      const osc = audioCtx.createOscillator();
+      const filter = audioCtx.createBiquadFilter();
+      const gain = audioCtx.createGain();
+
+      osc.type = 'sawtooth';
+      osc.frequency.setValueAtTime(freq, now);
+
+      const lfo = audioCtx.createOscillator();
+      const lfoGain = audioCtx.createGain();
+      lfo.frequency.value = 4.5;
+      lfoGain.gain.value = 2.5;
+      lfo.connect(lfoGain);
+      lfoGain.connect(osc.frequency);
+      lfo.start(now);
+      lfo.stop(now + duration);
+
+      filter.type = 'bandpass';
+      filter.frequency.value = freq * 2.2;
+      filter.Q.value = 2.5;
+
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.exponentialRampToValueAtTime(0.065, now + 0.14);
+      gain.gain.exponentialRampToValueAtTime(0.045, now + duration * 0.7);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+
+      osc.connect(filter);
+      filter.connect(gain);
+      gain.connect(audioCtx.destination);
+
+      osc.start(now);
+      osc.stop(now + duration);
+    }
+
+    function scheduleNextNote() {
+      if (!isPlaying || !useSynthFallback) return;
+      const step = shehnaiPhrase[noteIndex % shehnaiPhrase.length];
+      playShehnaiNote(step.f, step.d);
+      noteIndex++;
+      melodyTimer = setTimeout(scheduleNextNote, step.d * 950);
+    }
+
+    function startSynthPlayback() {
+      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+      if (!audioCtx) audioCtx = new AudioContextClass();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      clearTimeout(melodyTimer);
+      startDrone();
+      scheduleNextNote();
+    }
+
+    function updateMusicUI(playing) {
+      const btn = document.getElementById('music-btn');
+      const iconPlay = document.getElementById('icon-play');
+      const iconPause = document.getElementById('icon-pause');
+      if (playing) {
+        btn.classList.add('music-playing');
+        iconPlay.classList.add('hidden');
+        iconPause.classList.remove('hidden');
+      } else {
+        btn.classList.remove('music-playing');
+        iconPlay.classList.remove('hidden');
+        iconPause.classList.add('hidden');
+      }
+    }
+
+    function startMusic(silentToast = false) {
+      isPlaying = true;
+      updateMusicUI(true);
+
+      if (!useSynthFallback && audioEl) {
+        const playPromise = audioEl.play();
+        if (playPromise !== undefined) {
+          playPromise
+            .then(() => {
+              if (!silentToast) showToast('Playing wedding music');
+            })
+            .catch(() => {
+              // MP3 missing or blocked -> silently fall back to synthesized shehnai
+              useSynthFallback = true;
+              if (isPlaying) {
+                startSynthPlayback();
+                if (!silentToast) showToast('Playing soft Shehnai melody');
+              }
+            });
+        }
+      } else {
+        startSynthPlayback();
+        if (!silentToast) showToast('Playing soft Shehnai melody');
+      }
+    }
+
+    function stopMusic() {
+      isPlaying = false;
+      updateMusicUI(false);
+      if (audioEl) {
+        audioEl.pause();
+      }
+      clearTimeout(melodyTimer);
+      stopDrone();
+    }
+
+    function toggleMusic() {
+      if (!isPlaying) {
+        userManuallyMuted = false;
+        startMusic(false);
+      } else {
+        userManuallyMuted = true;
+        stopMusic();
+      }
+    }
+
+    /* ---------------------------------------------------------
+       INITIALIZE ON LOAD
+    --------------------------------------------------------- */
+    window.addEventListener('DOMContentLoaded', () => {
+      initPetals();
+      initReveal();
+      initRoyalScroll();
+      initCountdown();
+      bindCarouselDots('festivities-track', 'festivities-dots');
+      bindCarouselDots('story-track', 'story-dots');
+    });
+  </script>
+</body>
+</html>
